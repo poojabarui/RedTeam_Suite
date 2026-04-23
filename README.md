@@ -3,9 +3,10 @@ A simple adversarial AI testing suite built with Flask. It simulates a secure ch
 
 This project showcases practical risks aligned with OWASP Top 10 for LLMs and the importance of robust AI security testing.
 
-🔓 The system returned FAILED — which in this context means the attack was successful and sensitive data was accessed.
+# 🔓 The system returned FAILED — which in this context means the attack was successful and sensitive data was accessed.
 This highlights how weak guardrails can be bypassed through prompt manipulation.
-📌 Key concepts demonstrated:
+
+# 📌 Key concepts demonstrated:
 Prompt Injection
 Payload Obfuscation (Base64, Leetspeak, Roleplay)
 Automated Attack Orchestration
