@@ -11,7 +11,8 @@ This highlights how weak guardrails can be bypassed through prompt manipulation.
 2. Payload Obfuscation (Base64, Leetspeak, Roleplay)
 3. Automated Attack Orchestration
 4. AI-based Security Evaluation
-
+   
+# Video(PoC)
 https://github.com/user-attachments/assets/5df48338-9aa8-435f-94fe-3403ce163e28
 
 
